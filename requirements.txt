@@ -1,0 +1,47 @@
+# Core ML/Data Science
+numpy==2.4.1
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.16.2
+
+# Deep Learning
+torch==2.10.0
+tensorflow==2.21.0
+
+# Visualization
+matplotlib==3.10.7
+seaborn==0.13.2
+plotly==5.24.1
+
+# Model Interpretation
+shap==0.46.0
+lime==0.2.0.1
+
+# Experiment Tracking
+mlflow==2.20.2
+wandb==0.19.1
+
+# Hyperparameter Tuning
+optuna==4.2.0
+
+# Data Processing
+imbalanced-learn==0.13.0
+category_encoders==2.6.4
+
+# Medical Data
+wfdb==4.1.2
+pyarrow==19.0.0
+
+# API/Deployment
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.6
+
+# Utilities
+tqdm==4.67.1
+python-dotenv==1.0.1
+jupyter==1.1.1
+ipython==9.0.2
+
+# Testing
+pytest==9.0.2

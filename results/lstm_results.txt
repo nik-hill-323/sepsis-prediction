@@ -1,0 +1,19 @@
+LSTM MODEL RESULTS
+============================================================
+
+Architecture: 2-layer Bidirectional LSTM
+Hidden size: 64
+Dropout: 0.3
+
+utility_score       : 0.0878
+true_positives      : 196
+false_positives     : 248
+true_negatives      : 1552
+false_negatives     : 4
+sensitivity         : 0.98
+specificity         : 0.8622222222222222
+precision           : 0.44144144144144143
+f1_score            : 0.6086956521739131
+accuracy            : 0.874
+roc_auc             : 0.9753305555555556
+pr_auc              : 0.8890786636954814
